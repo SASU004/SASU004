@@ -1,3 +1,6 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=SASU004&theme=0)](https://git-wrapped.com/profiles/SASU004)
+
+
 ### Open Source Contributions
 
 - [FreeLLMAPI #2036](https://github.com/tashfeenahmed/freellmapi/pull/2036) — Removed AINative Studio from the free-provider setup checklist since it has no free tier.
